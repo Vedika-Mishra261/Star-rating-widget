@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple interactive star rating widget built with HTML, CSS, and JavaScript.">
+  <title>Interactive Star Rating Widget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="rating-card" aria-labelledby="widget-title">
+      <p class="eyebrow">Your feedback matters</p>
+      <h1 id="widget-title">How was your experience?</h1>
+      <p class="intro">Select a star rating from 1 to 5.</p>
+
+      <div class="stars" id="stars" role="group" aria-label="Star rating">
+        <button class="star" type="button" data-value="1" aria-label="Rate 1 star" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.5l2.9 5.88 6.49.95-4.7 4.58 1.11 6.46L12 17.28l-5.8 3.09 1.11-6.46-4.7-4.58 6.49-.95L12 2.5z" />
+          </svg>
+        </button>
+        <button class="star" type="button" data-value="2" aria-label="Rate 2 stars" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.5l2.9 5.88 6.49.95-4.7 4.58 1.11 6.46L12 17.28l-5.8 3.09 1.11-6.46-4.7-4.58 6.49-.95L12 2.5z" />
+          </svg>
+        </button>
+        <button class="star" type="button" data-value="3" aria-label="Rate 3 stars" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.5l2.9 5.88 6.49.95-4.7 4.58 1.11 6.46L12 17.28l-5.8 3.09 1.11-6.46-4.7-4.58 6.49-.95L12 2.5z" />
+          </svg>
+        </button>
+        <button class="star" type="button" data-value="4" aria-label="Rate 4 stars" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.5l2.9 5.88 6.49.95-4.7 4.58 1.11 6.46L12 17.28l-5.8 3.09 1.11-6.46-4.7-4.58 6.49-.95L12 2.5z" />
+          </svg>
+        </button>
+        <button class="star" type="button" data-value="5" aria-label="Rate 5 stars" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.5l2.9 5.88 6.49.95-4.7 4.58 1.11 6.46L12 17.28l-5.8 3.09 1.11-6.46-4.7-4.58 6.49-.95L12 2.5z" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <p class="rating-value" id="rating-value">No rating selected yet</p>
+        <p class="rating-message" id="rating-message">Choose a star to get started.</p>
+      </div>
+
+      <button class="reset-button" id="reset-button" type="button">Reset rating</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
